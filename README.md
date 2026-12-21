@@ -1,68 +1,140 @@
-<img width="1584" height="396" alt="banner" src="https://github.com/user-attachments/assets/4846e377-390c-4ddc-8958-86c7b7993564" />
-<!-- Save this as README.md in the repo: abderrahim-ghmouch/abderrahim-ghmouch -->
+<div align="center">
+  <img width="100%" alt="Abderrahim Ghmouch Banner" src="https://github.com/user-attachments/assets/4846e377-390c-4ddc-8958-86c7b7993564" />
+</div>
 
-<h1 align="center">Abderrahim Ghmouch</h1>
-<p align="center"><i>I build clean web apps, from the interface to the backend.</i><br/>CS student & junior fullstack developer · Casablanca 🇲🇦</p>
+<br />
 
-# About Me
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Abderrahim+Ghmouch+%E2%80%94+Software+Developer;Fullstack+Web+%E2%80%A2+React+%26+Tailwind+%E2%80%A2+Laravel+%26+Node.js;Based+in+Casablanca+%F0%9F%87%B2%F0%9F%87%A6+%E2%80%A2+Open+to+Opportunities" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1000&color=111111&center=true&vCenter=true&width=650&lines=Abderrahim+Ghmouch+%E2%80%94+Software+Developer;Fullstack+Web+%E2%80%A2+React+%26+Tailwind+%E2%80%A2+Laravel+%26+Node.js;Based+in+Casablanca+%F0%9F%87%B2%F0%9F%87%A6+%E2%80%A2+Open+to+Opportunities" />
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1000&color=111111&center=true&vCenter=true&width=650&lines=Abderrahim+Ghmouch+%E2%80%94+Software+Developer" />
+  </picture>
+</div>
 
-Junior web developer focused on frontend and fullstack work. I'm comfortable on both sides of an app: React and Tailwind for the interface, and PHP/Laravel or Node/Express for the backend, with SQL and NoSQL databases behind them. I care about clean code, readable UIs, well-structured APIs, and shipping projects that actually work end to end. I keep improving through hands-on projects and team collaborations.
-
-Currently open to **internships, junior roles, and collaborations** where I can contribute to real products and grow alongside a strong team.
-
-# Tech Stack
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-
-# Featured Projects
-
-<!-- Repo names below are real. Edit the one-line descriptions to match what each project actually does. -->
-
-| Project |
-|---|---|
-| [**donify**](https://github.com/abderrahim-ghmouch/donify) | 
-| [**linkup**](https://github.com/abderrahim-ghmouch/linkup) |
-| [**CineHall**](https://github.com/bahaztariq/CineHall) |
-| [**dashboard-GC**](https://github.com/abderrahim-ghmouch/dashboard-GC) | 
-
-
-<h2>
-  <a href="https://github.com/abderrahim-ghmouch/donify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=donify&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/abderrahim-ghmouch/linkup"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=linkup&theme=tokyonight&hide_border=true" /></a>
+<p align="center">
+  <a href="mailto:abderrahimghmouch47@gmail.com">
+    <img src="https://img.shields.io/badge/Email-abderrahimghmouch47%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/abderrahim-ghmouch-3a10aa228/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-262626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="tel:+212658808598">
+    <img src="https://img.shields.io/badge/Phone-%2B212%20658808598-404040?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=abderrahim-ghmouch&label=Views&color=111111&style=for-the-badge" alt="Profile Views" />
 </p>
 
-# GitHub Stats
+---
 
-<h3>
-  <img src="https://streak-stats.demolab.com/?user=abderrahim-ghmouch&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim-ghmouch&layout=compact&theme=tokyonight&hide_border=true" />
-</h>
+### `01.` About Me
 
-# Random Dev Quote
+I'm **Abderrahim Ghmouch**, a CS student and junior fullstack software developer from **Casablanca, Morocco**. I build clean, end-to-end web applications — crafting responsive interfaces with **React & Tailwind CSS** and reliable backends with **PHP/Laravel** or **Node.js/Express** backed by SQL & NoSQL databases.
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+- **Focus:** Clean architecture, readable UIs, and well-structured REST APIs
+- **Currently:** Shipping hands-on projects and sharpening fullstack workflows
+- **Status:** Open to **internships, junior developer roles, and collaborations**
 
-# Let's Connect
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abderrahim-ghmouch-3a10aa228/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abderrahimghmouch47@gmail.com)
+### `02.` Tech Stack
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,100:0d1117&height=80&section=footer" width="100%" />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,react,tailwind,vite,nodejs,express,laravel&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,php,react,tailwind,vite,nodejs,express,laravel&theme=light" />
+    <img alt="Core Stack" src="https://skillicons.dev/icons?i=html,css,js,php,react,tailwind,vite,nodejs,express,laravel&theme=dark" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,figma,postman,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,figma,postman,vscode&theme=light" />
+    <img alt="Databases & Tools" src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,figma,postman,vscode&theme=dark" />
+  </picture>
+</div>
+
+---
+
+### `03.` Featured Work
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/abderrahim-ghmouch/donify">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=donify&bg_color=000000&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&border_color=262626" />
+            <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=donify&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+            <img alt="donify" src="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=donify&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+          </picture>
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/abderrahim-ghmouch/linkup">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=linkup&bg_color=000000&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&border_color=262626" />
+            <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=linkup&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+            <img alt="linkup" src="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=linkup&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+          </picture>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/abderrahim-ghmouch/factoryPlus">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=factoryPlus&bg_color=000000&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&border_color=262626" />
+            <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=factoryPlus&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+            <img alt="factoryPlus" src="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=factoryPlus&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+          </picture>
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/abderrahim-ghmouch/quizcore">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=quizcore&bg_color=000000&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&border_color=262626" />
+            <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=quizcore&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+            <img alt="quizcore" src="https://github-readme-stats.vercel.app/api/pin/?username=abderrahim-ghmouch&repo=quizcore&bg_color=ffffff&title_color=111111&text_color=525252&icon_color=111111&border_color=e5e5e5" />
+          </picture>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### `04.` GitHub Analytics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=abderrahim-ghmouch&background=000000&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a3a3a3&sideLabels=a3a3a3&dates=737373" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=abderrahim-ghmouch&background=ffffff&border=e5e5e5&stroke=e5e5e5&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=525252&sideLabels=525252&dates=737373" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=abderrahim-ghmouch&background=ffffff&border=e5e5e5&stroke=e5e5e5&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=525252&sideLabels=525252&dates=737373" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim-ghmouch&layout=compact&bg_color=000000&title_color=ffffff&text_color=d4d4d4&border_color=262626" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim-ghmouch&layout=compact&bg_color=ffffff&title_color=111111&text_color=404040&border_color=e5e5e5" />
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahim-ghmouch&layout=compact&bg_color=ffffff&title_color=111111&text_color=404040&border_color=e5e5e5" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim-ghmouch&bg_color=000000&color=a3a3a3&line=ffffff&point=ffffff&area=true&area_color=404040&hide_border=false&border_color=262626&custom_title=Contribution%20Activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim-ghmouch&bg_color=ffffff&color=525252&line=111111&point=111111&area=true&area_color=d4d4d4&hide_border=false&border_color=e5e5e5&custom_title=Contribution%20Activity" />
+    <img alt="Contribution Activity Graph" width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=abderrahim-ghmouch&bg_color=ffffff&color=525252&line=111111&point=111111&area=true&area_color=d4d4d4&hide_border=false&border_color=e5e5e5&custom_title=Contribution%20Activity" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:262626,100:525252&height=90&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f5f5f5,50:a3a3a3,100:111111&height=90&section=footer" />
+    <img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:f5f5f5,50:a3a3a3,100:111111&height=90&section=footer" />
+  </picture>
+</div>
