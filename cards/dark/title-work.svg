@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="58" viewBox="0 0 900 58" role="img" aria-label="Selected Work">
+  <style>
+    .idx { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 2px; fill: #666666; }
+    .ttl { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; letter-spacing: -0.4px; fill: #f5f5f5; }
+  </style>
+  <line x1="1" y1="30" x2="210" y2="30" stroke="#262626" stroke-width="1"/>
+  <text class="idx" x="228" y="34">06 / SELECTED WORK</text>
+  <line x1="398" y1="30" x2="899" y2="30" stroke="#262626" stroke-width="1"/>
+  <rect x="1" y="29" width="44" height="2" fill="#ffffff">
+    <animate attributeName="x" values="1;855;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
