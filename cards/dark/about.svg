@@ -24,7 +24,7 @@
   <text class="num" x="622" y="88">40</text>
   <text class="lbl" x="622" y="108">PUBLIC REPOS</text>
 
-  <text class="num" x="742" y="88">507</text>
+  <text class="num" x="742" y="88">509</text>
   <text class="lbl" x="742" y="108">COMMITS (1Y)</text>
 
   <line x1="622" y1="126" x2="862" y2="126" stroke="#262626" stroke-width="1"/>
