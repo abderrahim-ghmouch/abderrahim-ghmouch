@@ -1,0 +1,14 @@
+{
+  "user": "abderrahim-ghmouch",
+  "word": "ABDERRAHIM",
+  "dark": {
+    "empty": "#16221E",
+    "word": "#E0B24C",
+    "levels": ["#1B4B3C", "#217E61", "#28B388", "#5BD6AE"]
+  },
+  "light": {
+    "empty": "#E6EEEB",
+    "word": "#B58117",
+    "levels": ["#B8DCCF", "#65B096", "#0F6D52", "#094A37"]
+  }
+}

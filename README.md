@@ -43,8 +43,8 @@ PHP · Laravel · Blade · JavaScript · TypeScript · React · Tailwind CSS · 
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/dark/heatmap.svg">
-  <img src="cards/light/heatmap.svg" width="100%" alt="Contribution calendar refreshed daily by GitHub Actions">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="ABDERRAHIM spelled with my real GitHub contribution graph">
 </picture>
 
 <picture>
