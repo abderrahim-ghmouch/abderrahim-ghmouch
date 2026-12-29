@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-label="About Abderrahim Ghmouch">
   <style>
-    .idx { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 2px; fill: #8a8a8a; }
-    .title { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #0a0a0a; }
-    .body { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #525252; }
-    .num { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; letter-spacing: -0.8px; fill: #0a0a0a; }
-    .lbl { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: 1.4px; fill: #8a8a8a; }
+    .idx { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 2px; fill: #7B9189; }
+    .title { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #0E221C; }
+    .body { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #4C635B; }
+    .num { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; letter-spacing: -0.8px; fill: #0E221C; }
+    .lbl { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: 1.4px; fill: #7B9189; }
     .blink { animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
-  <rect x="1" y="1" width="898" height="176" rx="14" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="176" rx="14" fill="#F6FAF8" stroke="#D2E0DA" stroke-width="1"/>
 
   <text class="idx" x="34" y="34">01 / ABOUT</text>
-  <rect class="blink" x="120" y="24" width="6" height="12" fill="#0a0a0a"/>
+  <rect class="blink" x="120" y="24" width="6" height="12" fill="#0F6D52"/>
 
   <text class="title" x="34" y="68">Building clean web apps from interface to backend.</text>
   <text class="body" x="34" y="96">CS student &amp; junior fullstack developer based in Casablanca. I craft responsive</text>
@@ -19,7 +19,7 @@
   <text class="body" x="34" y="138">&amp; Express — backed by SQL &amp; NoSQL databases.</text>
 
   <!-- Right-side stats divider -->
-  <line x1="590" y1="28" x2="590" y2="150" stroke="#e5e5e5" stroke-width="1"/>
+  <line x1="590" y1="28" x2="590" y2="150" stroke="#D2E0DA" stroke-width="1"/>
 
   <text class="num" x="622" y="88">40</text>
   <text class="lbl" x="622" y="108">PUBLIC REPOS</text>
@@ -27,6 +27,6 @@
   <text class="num" x="742" y="88">515</text>
   <text class="lbl" x="742" y="108">COMMITS (1Y)</text>
 
-  <line x1="622" y1="126" x2="862" y2="126" stroke="#e5e5e5" stroke-width="1"/>
+  <line x1="622" y1="126" x2="862" y2="126" stroke="#D2E0DA" stroke-width="1"/>
   <text class="lbl" x="622" y="146">FOCUS · FULLSTACK · REST APIS · UI</text>
 </svg>

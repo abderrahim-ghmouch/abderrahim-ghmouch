@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Abderrahim Ghmouch - Software Developer">
   <defs>
     <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="0.4">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#efefef"/>
-      <stop offset="100%" stop-color="#d4d4d4"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6FAF8"/>
+      <stop offset="100%" stop-color="#E6F1EC"/>
     </linearGradient>
     <linearGradient id="strokeFade-light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0a0a0a" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#0F6D52" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0F6D52" stop-opacity="0.08"/>
     </linearGradient>
     <clipPath id="clipHero-light">
       <rect x="1" y="1" width="898" height="268" rx="16"/>
     </clipPath>
   </defs>
   <style>
-    .kicker { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 2.2px; fill: #525252; font-weight: 500; }
-    .name { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 700; letter-spacing: -1.4px; fill: #0a0a0a; }
-    .role { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 400; fill: #525252; }
-    .meta { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #8a8a8a; }
-    .badge { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; letter-spacing: 1.4px; fill: #0a0a0a; font-weight: 600; }
+    .kicker { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 2.2px; fill: #4C635B; font-weight: 500; }
+    .name { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 700; letter-spacing: -1.4px; fill: #0E221C; }
+    .role { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 400; fill: #4C635B; }
+    .meta { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #7B9189; }
+    .badge { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; letter-spacing: 1.4px; fill: #0E221C; font-weight: 600; }
     .wave { stroke-dasharray: 980; stroke-dashoffset: 980; animation: draw 2.4s cubic-bezier(.22,.61,.36,1) forwards, breathe 7s ease-in-out 2.4s infinite; }
     .wave2 { stroke-dasharray: 640; stroke-dashoffset: 640; animation: draw2 2.8s cubic-bezier(.22,.61,.36,1) 0.3s forwards; }
     .pulse { animation: pulse 2.2s ease-in-out infinite; }
@@ -32,23 +32,23 @@
     @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
   </style>
 
-  <rect x="1" y="1" width="898" height="268" rx="16" fill="url(#bg-light)" stroke="#e5e5e5" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="268" rx="16" fill="url(#bg-light)" stroke="#D2E0DA" stroke-width="1"/>
 
   <g clip-path="url(#clipHero-light)">
     <!-- Subtle editorial grid lines -->
-    <line x1="620" y1="0" x2="620" y2="270" stroke="#e5e5e5" stroke-width="1" opacity="0.45"/>
-    <line x1="760" y1="0" x2="760" y2="270" stroke="#e5e5e5" stroke-width="1" opacity="0.3"/>
+    <line x1="620" y1="0" x2="620" y2="270" stroke="#D2E0DA" stroke-width="1" opacity="0.45"/>
+    <line x1="760" y1="0" x2="760" y2="270" stroke="#D2E0DA" stroke-width="1" opacity="0.3"/>
     <!-- Organic monochrome signature wave echoing the profile banner -->
     <path class="wave" d="M 555 245 C 585 45, 650 30, 675 155 C 700 265, 745 140, 785 95 C 820 55, 855 150, 915 170"
           fill="none" stroke="url(#strokeFade-light)" stroke-width="26" stroke-linecap="round"/>
     <path class="wave2" d="M 540 215 C 595 95, 675 215, 745 120 C 795 52, 850 115, 920 75"
-          fill="none" stroke="#0a0a0a" stroke-width="1.5" opacity="0.32" stroke-linecap="round"/>
+          fill="none" stroke="#0F6D52" stroke-width="1.5" opacity="0.32" stroke-linecap="round"/>
   </g>
 
   <!-- Availability pill -->
   <g class="fade1">
-    <rect x="48" y="40" width="212" height="28" rx="14" fill="#f2f2f2" stroke="#bdbdbd" stroke-width="1"/>
-    <circle class="pulse" cx="65" cy="54" r="4" fill="#0a0a0a"/>
+    <rect x="48" y="40" width="212" height="28" rx="14" fill="#D8EFE6" stroke="#9DB8AE" stroke-width="1"/>
+    <circle class="pulse" cx="65" cy="54" r="4" fill="#0F6D52"/>
     <text class="badge" x="78" y="58">OPEN TO OPPORTUNITIES</text>
   </g>
 
@@ -60,11 +60,11 @@
 
   <!-- Contact row -->
   <g class="fade3">
-    <line x1="48" y1="202" x2="520" y2="202" stroke="#e5e5e5" stroke-width="1"/>
+    <line x1="48" y1="202" x2="520" y2="202" stroke="#D2E0DA" stroke-width="1"/>
     <text class="meta" x="48" y="229">Casablanca, MA</text>
-    <circle cx="164" cy="225" r="2" fill="#8a8a8a"/>
+    <circle cx="164" cy="225" r="2" fill="#7B9189"/>
     <text class="meta" x="178" y="229">abderrahimghmouch47@gmail.com</text>
-    <circle cx="408" cy="225" r="2" fill="#8a8a8a"/>
+    <circle cx="408" cy="225" r="2" fill="#7B9189"/>
     <text class="meta" x="422" y="229">+212 658808598</text>
   </g>
 </svg>
