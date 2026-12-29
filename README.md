@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Abderrahim Ghmouch — Fullstack web developer in Casablanca working with PHP, Laravel, JavaScript, and React">
+  <img src="assets/signature-light.svg" width="100%" alt="Abderrahim Ghmouch — Fullstack web developer in Casablanca working with PHP, Laravel, JavaScript, and React. Dima Raja.">
 </picture>
 
 # Fullstack web apps, built cleanly.
@@ -17,28 +17,25 @@ I build web applications end to end from Casablanca — backend APIs and data mo
 
 <a href="https://github.com/abderrahim-ghmouch/donify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-donify-dark.svg"><img src="assets/project-donify-light.svg" width="100%" alt="Donify — Crowdfunding platform built with PHP and Laravel, Stripe Checkout and Connect, analytics, watchlist, and Docker"></picture></a>
 
-**[Donify](https://github.com/abderrahim-ghmouch/donify)** is a crowdfunding platform that connects campaign creators with donors. Includes campaign discovery, watchlists, live analytics, institutional auth, Stripe Checkout & Connect payouts, and Docker setup.
-
 <table>
 <tr>
 <td width="50%">
-<a href="https://github.com/abderrahim-ghmouch/KARI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kari-dark.svg"><img src="assets/project-kari-light.svg" width="100%" alt="KARI — Short-term rental web app built with PHP, MySQL, and Tailwind CSS"></picture></a><br>
-<strong><a href="https://github.com/abderrahim-ghmouch/KARI">KARI</a></strong> · Short-term rental platform with Traveler and Host roles, reservations, wishlists, ratings, and auto-initialized PDO schema.
+<a href="https://github.com/abderrahim-ghmouch/KARI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kari-dark.svg"><img src="assets/project-kari-light.svg" width="100%" alt="KARI — Short-term rental web app built with PHP, MySQL, and Tailwind CSS"></picture></a>
 </td>
 <td width="50%">
-<a href="https://github.com/abderrahim-ghmouch/geoAssist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-geoassist-dark.svg"><img src="assets/project-geoassist-light.svg" width="100%" alt="geoAssist — Fullstack map assistant built with React 19, Leaflet, Express 5, and MongoDB"></picture></a><br>
-<strong><a href="https://github.com/abderrahim-ghmouch/geoAssist">geoAssist</a></strong> · Interactive map app pairing React 19 + Leaflet with an Express 5, MongoDB, JWT & Swagger API in Docker Compose.
+<a href="https://github.com/abderrahim-ghmouch/geoAssist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-geoassist-dark.svg"><img src="assets/project-geoassist-light.svg" width="100%" alt="geoAssist — Fullstack map assistant built with React 19, Leaflet, Express 5, and MongoDB"></picture></a>
 </td>
 </tr>
 </table>
 
 <a href="https://github.com/abderrahim-ghmouch/linkup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-linkup-dark.svg"><img src="assets/project-linkup-light.svg" width="100%" alt="LinkUp — Networking and profile app built with Laravel and Blade"></picture></a>
 
-**[LinkUp](https://github.com/abderrahim-ghmouch/linkup)** · Networking and profile web app built with Laravel authentication, Blade templates, a user dashboard, and profile management routes.
-
 ## Tools
 
-PHP · Laravel · Blade · JavaScript · TypeScript · React · Tailwind CSS · Node.js · Express · MySQL · MongoDB · Leaflet · Stripe · Docker · Git
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="PHP, Laravel, Blade, JavaScript, TypeScript, React, Tailwind CSS, Node.js, Express, MySQL, MongoDB, Leaflet, Stripe, Docker, Git">
+</picture>
 
 ## Activity
 
